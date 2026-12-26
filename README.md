@@ -4,7 +4,7 @@ HarmonyOS 公共 HAR 库多模块工程（Monorepo），统一承载可跨项目
 
 ## 目录结构
 
-- `connect/` — `@zzq/connect`：通用多候选端点连接、可插拔切换策略（`DefaultThenUpgrade` / `PriorityFirst` / `ParallelRace` / `Sticky`）、系统网络监听（含 VPN 感知）与 URL 基址重写 HAR 库。
+- `connect/` — `@zzq_kit/connect`：通用多候选端点连接、可插拔切换策略（`DefaultThenUpgrade` / `PriorityFirst` / `ParallelRace` / `Sticky`）、系统网络监听（含 VPN 感知）与 URL 基址重写 HAR 库。
 
 ## 环境与约定
 
@@ -31,7 +31,7 @@ hvigorw --no-daemon assembleHar --mode module -p module=connect@default -p produ
 ## 新增 HAR 模块约定
 
 1. 在根目录新建 `<lib>/` 目录并在 `build-profile.json5` 的 `modules` 中登记。
-2. 包名统一使用 `@zzq/<lib>`，各模块独立维护 `oh-package.json5` 的 `version`。
+2. 包名统一使用 `@zzq_kit/<lib>`，各模块独立维护 `oh-package.json5` 的 `version`。
 3. 每个模块必须具备独立 `Index.ets` 出口、`consumer-rules.txt`（保证消费方开启 Release 混淆时零配置保留导出符号）与 Hypium 本地单元测试。
 4. 模块间严禁循环依赖。
 5. 注释写在对应字段、语句或区块上方，禁止行尾注释。
@@ -42,7 +42,7 @@ hvigorw --no-daemon assembleHar --mode module -p module=connect@default -p produ
 
 ```json5
 "dependencies": {
-  "@zzq/connect": "file:./libs/connect.har"
+  "@zzq_kit/connect": "file:./libs/connect.har"
 }
 ```
 
@@ -50,6 +50,6 @@ hvigorw --no-daemon assembleHar --mode module -p module=connect@default -p produ
 
 ```json5
 "dependencies": {
-  "@zzq/connect": "^1.0.0"
+  "@zzq_kit/connect": "^1.0.0"
 }
 ```

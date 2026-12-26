@@ -1,4 +1,4 @@
-# `@zzq/connect`
+# `@zzq_kit/connect`
 
 通用多候选端点连接与自动切换 HarmonyOS HAR 库，适用于 WebDAV、Docker / NAS 自托管服务、个人网盘等多地址（局域网 / Tailscale / WireGuard / 公网域名）客户端。
 
@@ -19,14 +19,14 @@
 ### 1. OpenHarmony 官方中心仓（推荐）
 
 ```bash
-ohpm install @zzq/connect
+ohpm install @zzq_kit/connect
 ```
 
 或在模块 `oh-package.json5` 中添加：
 
 ```json5
 "dependencies": {
-  "@zzq/connect": "^1.0.0"
+  "@zzq_kit/connect": "^1.0.0"
 }
 ```
 
@@ -40,7 +40,7 @@ hvigorw --no-daemon assembleHar --mode module -p module=connect@default -p produ
 
 ```json5
 "dependencies": {
-  "@zzq/connect": "file:./libs/connect.har"
+  "@zzq_kit/connect": "file:./libs/connect.har"
 }
 ```
 
@@ -55,7 +55,7 @@ import {
   EndpointConnectionCoordinator,
   HttpEndpointProber,
   SystemNetworkMonitor
-} from '@zzq/connect';
+} from '@zzq_kit/connect';
 
 const lan = ConnectEndpointCandidate.create('http://192.168.1.10:2283/', {
   id: 'lan',
