@@ -1,0 +1,9 @@
+{
+  "name": "@zzq/connect",
+  "version": "1.0.0",
+  "description": "Generic multi-candidate endpoint connection, pluggable strategy (DefaultThenUpgrade/PriorityFirst/ParallelRace/Sticky), network-switch probe and URL rebase HAR library.",
+  "main": "Index.ets",
+  "author": "JokeenZhang",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}
