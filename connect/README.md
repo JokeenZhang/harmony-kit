@@ -16,7 +16,21 @@
 
 ## 安装方式
 
-### 1. 离线 `.har` 引用
+### 1. OpenHarmony 官方中心仓（推荐）
+
+```bash
+ohpm install @zzq/connect
+```
+
+或在模块 `oh-package.json5` 中添加：
+
+```json5
+"dependencies": {
+  "@zzq/connect": "^1.0.0"
+}
+```
+
+### 2. 离线 `.har` 引用（本地调试或内网备选）
 
 ```bash
 hvigorw --no-daemon assembleHar --mode module -p module=connect@default -p product=default -p buildMode=release
@@ -27,14 +41,6 @@ hvigorw --no-daemon assembleHar --mode module -p module=connect@default -p produ
 ```json5
 "dependencies": {
   "@zzq/connect": "file:./libs/connect.har"
-}
-```
-
-### 2. 私有 `ohpm-repo`
-
-```json5
-"dependencies": {
-  "@zzq/connect": "^1.0.0"
 }
 ```
 
