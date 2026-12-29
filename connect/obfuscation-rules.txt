@@ -42,6 +42,7 @@ optionalEndpoint
 probeTimeoutMs
 networkSwitchDebounceMs
 failoverCooldownMs
+foregroundCooldownMs
 strategy
 parallelGraceMs
 candidates
@@ -140,6 +141,9 @@ currentActiveEndpoint
 currentActiveRole
 currentActiveCandidate
 currentState
+currentLastFailureCategory
+attachShouldSkipForegroundReconcile
+reportEndpointSuccess
 attachOnEndpointChanged
 attachOnStateChanged
 attachOnWillSwitch
