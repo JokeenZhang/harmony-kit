@@ -92,3 +92,7 @@ const resolution = await coordinator.connect(ConnectTriggerReason.Startup);
 - **自动保留混淆规则**：`build-profile.json5` 已配置 `consumerFiles: ["./consumer-rules.txt"]`，消费方开启 Release 混淆时自动保留全部公开 API、枚举、字段与方法。
 - **系统版本**：依赖 API 23+ `http.HttpRequestOptions.customMethod` / `maxRedirects` 与 API 12+ `BEARER_VPN`；推荐宿主 `compatibleSdkVersion >= 6.1.0(23)`（本仓统一 `6.1.1(24)`，可直接运行在鸿蒙 6.1+ / 鸿蒙 7+）。
 - **严格模式**：请确保消费方 `build-profile.json5` 开启 `useNormalizedOHMUrl: true`。
+
+## 开源协议
+
+本模块采用 [Apache License 2.0](./LICENSE) 协议开源。

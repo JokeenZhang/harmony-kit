@@ -117,12 +117,14 @@ harmony-kit/
 │   └── oh-package.json5   # 模块元信息
 ├── build-profile.json5    # 工程构建与模块登记配置
 ├── code-linter.json5      # 代码静态检查配置
+├── LICENSE                # Apache-2.0 开源协议
+├── NOTICE                 # 版权与归属声明
 └── oh-package.json5       # 根工程依赖配置
 ```
 
 ## 开源协议
 
-本项目采用 [Apache License 2.0](./connect/LICENSE) 协议开源。
+本项目采用 [Apache License 2.0](./LICENSE) 协议开源，版权与归属声明见 [`NOTICE`](./NOTICE)。
 
 ## 反馈与建议
 
